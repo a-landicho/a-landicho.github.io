@@ -6,7 +6,7 @@
 // How it stays smooth: while anything travels (row, panel, title), no 3D model is redrawn. The buildings move as sharp pictures of
 // themselves. Once still, the front (or open) building is drawn live again. Every movement is a spring, so a new click can take over at once.
 import * as THREE from './vendor/three.module.min.js'; // by its path, so the 3D also works in browsers without import maps (iPhones before iOS 16.4)
-import { MODELS } from './models-config.js?v=21';
+import { MODELS } from './models-config.js?v=22';
 import { scaleFigures } from './scale-figures.js?v=2';
 import { SiteContext } from './site-context.js?v=22';
 import { pose, slide, FLOOR } from './camera.js?v=2';
